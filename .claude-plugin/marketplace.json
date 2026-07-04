@@ -50,6 +50,19 @@
       "skills": [
         "./skills/claude-api"
       ]
+    },
+    {
+      "name": "accountingplanr-skills",
+      "description": "AccountingPlanr: supporting skills for a full-service accounting/tax firm operations system, covering entity structuring tax calculations, engagement letters, compliance deadline calendars, client report writing, and multi-client close checklists",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/accountingplanr-tax-savings-calculator",
+        "./skills/accountingplanr-engagement-letter",
+        "./skills/accountingplanr-compliance-calendar",
+        "./skills/accountingplanr-client-report-builder",
+        "./skills/accountingplanr-close-checklist"
+      ]
     }
   ]
 }
